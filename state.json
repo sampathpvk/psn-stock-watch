@@ -1,10 +1,10 @@
 {
   "_meta": {
     "health_alert": {
-      "amazon": 1795992274,
+      "amazon": 1796236385,
       "flipkart": 1796168549
     },
-    "last_heartbeat": 1796101247
+    "last_heartbeat": 1796236385
   },
   "amazon-3000": {
     "deal": false,
