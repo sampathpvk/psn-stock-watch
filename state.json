@@ -4,7 +4,7 @@
       "amazon": 1797725282,
       "flipkart": 1797742450
     },
-    "last_heartbeat": 1797716677
+    "last_heartbeat": 1797807059
   },
   "amazon-3000": {
     "deal": false,
@@ -17,16 +17,13 @@
   },
   "flipkart-3000": {
     "deal": false,
-    "fail_since": 1797725282,
     "last_alert": 1793102514
   },
   "flipkart-5000": {
-    "deal": false,
-    "fail_since": 1797725282
+    "deal": false
   },
   "flipkart-gta6": {
     "deal": false,
-    "fail_since": 1797725282,
     "last_alert": 1795056361
   }
 }
