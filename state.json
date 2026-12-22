@@ -12,7 +12,6 @@
   },
   "amazon-5000": {
     "deal": false,
-    "fail_since": 1797781713,
     "last_alert": 1796101247
   },
   "flipkart-3000": {
