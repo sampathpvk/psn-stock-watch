@@ -17,13 +17,16 @@
   },
   "flipkart-3000": {
     "deal": false,
+    "fail_since": 1798080362,
     "last_alert": 1797997273
   },
   "flipkart-5000": {
-    "deal": false
+    "deal": false,
+    "fail_since": 1798080362
   },
   "flipkart-gta6": {
     "deal": false,
+    "fail_since": 1798080362,
     "last_alert": 1795056361
   }
 }
