@@ -1,10 +1,10 @@
 {
   "_meta": {
     "health_alert": {
-      "amazon": 1797997273,
+      "amazon": 1798104593,
       "flipkart": 1797742450
     },
-    "last_heartbeat": 1797997273
+    "last_heartbeat": 1798104593
   },
   "amazon-3000": {
     "deal": false,
@@ -17,16 +17,13 @@
   },
   "flipkart-3000": {
     "deal": false,
-    "fail_since": 1798080362,
     "last_alert": 1797997273
   },
   "flipkart-5000": {
-    "deal": false,
-    "fail_since": 1798080362
+    "deal": false
   },
   "flipkart-gta6": {
     "deal": false,
-    "fail_since": 1798080362,
     "last_alert": 1795056361
   }
 }
