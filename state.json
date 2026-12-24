@@ -7,23 +7,24 @@
     "last_heartbeat": 1798104593
   },
   "amazon-3000": {
-    "deal": false,
-    "fail_since": 1797965870
+    "deal": false
   },
   "amazon-5000": {
     "deal": false,
-    "fail_since": 1797997273,
     "last_alert": 1796101247
   },
   "flipkart-3000": {
     "deal": false,
+    "fail_since": 1798148418,
     "last_alert": 1797997273
   },
   "flipkart-5000": {
-    "deal": false
+    "deal": false,
+    "fail_since": 1798148418
   },
   "flipkart-gta6": {
     "deal": true,
+    "fail_since": 1798148418,
     "last_alert": 1798130854
   }
 }
