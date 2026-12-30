@@ -4,27 +4,26 @@
       "amazon": 1798546497,
       "flipkart": 1798311182
     },
-    "last_heartbeat": 1798493593
+    "last_heartbeat": 1798593516
   },
   "amazon-3000": {
-    "deal": false
+    "deal": false,
+    "fail_since": 1798593516
   },
   "amazon-5000": {
     "deal": false,
+    "fail_since": 1798593516,
     "last_alert": 1796101247
   },
   "flipkart-3000": {
     "deal": false,
-    "fail_since": 1798574849,
     "last_alert": 1797997273
   },
   "flipkart-5000": {
-    "deal": false,
-    "fail_since": 1798574849
+    "deal": false
   },
   "flipkart-gta6": {
     "deal": false,
-    "fail_since": 1798574849,
     "last_alert": 1798516687
   }
 }
